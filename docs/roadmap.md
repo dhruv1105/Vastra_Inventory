@@ -22,7 +22,10 @@ edit (step 2), caption templates + sharing (step 3).
    HTTPS (`phone-test` skill), as owner and as seller, fix what turns up, merge. Then GitHub
    Actions on every pull request and push to `main`: lint, typecheck (`tsc --noEmit`), tests
    (`npm test`, plus the Postgres tests in a `postgres:16` service with `TEST_DATABASE_URL`) and
-   `npm run build`. Branch protection: `main` merges only when it is green. (Not built yet.)
+   `npm run build`. Branch protection: `main` merges only when it is green.
+   *CI built 2026-11-29* (`.github/workflows/ci.yml`: two jobs, "Type check, lint, tests, build"
+   and "Postgres tests"). Still open: the real-phone check, and branch protection (owner sets it
+   in GitHub → Settings → Branches, requiring both jobs).
 
 ### B. Go live
 
